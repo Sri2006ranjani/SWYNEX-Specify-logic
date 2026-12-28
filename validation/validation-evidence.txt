@@ -1,0 +1,14 @@
+T01: Normal input
+Expected: Output = 1
+Observed: Output = 1
+Result: PASS
+
+T02: Missing or empty input
+Expected: Reject missing input_b
+Observed: REJECTED: input_b is missing
+Result: PASS
+
+T03: Constraint violation
+Expected: Reject reset value 2
+Observed: REJECTED: reset must be 0 or 1
+Result: PASS
